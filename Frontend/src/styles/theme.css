@@ -1,0 +1,18 @@
+:root {
+  color-scheme: light;
+  --color-page: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-soft: #eaf7fb;
+  --color-ink: #172033;
+  --color-heading: #12192b;
+  --color-muted: #5d6678;
+  --color-primary: #ff9800;
+  --color-primary-dark: #ee7f00;
+  --color-blue: #006998;
+  --color-pink: #ff5f9f;
+  --color-purple: #7437f1;
+  --color-accent: #ffd34d;
+  --color-border: rgba(18, 25, 43, 0.1);
+  --shadow-soft: 0 16px 36px rgba(18, 25, 43, 0.1);
+  --shadow-card: 0 12px 28px rgba(18, 25, 43, 0.08);
+}
